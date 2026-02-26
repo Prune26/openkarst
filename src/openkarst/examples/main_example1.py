@@ -13,7 +13,7 @@ import openpnm as op
 import numpy as np
 
 # Needs pip install imageio-ffmpeg
-os.environ["IMAGEIO_FFMPEG_EXE"] = "/Users/jkordil_idaea/Downloads/ffmpeg" 
+os.environ["IMAGEIO_FFMPEG_EXE"] = "/home/prune/Documents/openkarst/.venv/lib/python3.11/site-packages/imageio_ffmpeg" 
 
 from openkarst.network_generation import compute_conduit_lengths
 from openkarst.visualization.animation_pyvista import animate_network

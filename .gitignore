@@ -96,3 +96,7 @@ venv.bak/
 
 # Log files
 logs/
+
+# Output
+Output/
+src/openkarst/examples/Output
